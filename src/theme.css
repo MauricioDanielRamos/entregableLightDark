@@ -1,0 +1,30 @@
+body {
+    transition: background-color 1s ease, color 1s ease;
+}
+body.light {
+    background-color: #fff;
+    color: #000;
+}
+
+body.dark {
+    background-color: #000;
+    color: #fff;
+}
+
+button {
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+body.light button {
+    background-color: #000;
+    color: #fff;
+}
+
+body.dark button {
+    background-color: #fff;
+    color: #000;
+}
